@@ -1,0 +1,15 @@
+# Anleitungen für Homey-Apps
+
+Hier findest du die Anleitungen zu den Homey-Apps von **andresensoft**. Tippe auf eine App, um ihre Anleitung zu öffnen.
+
+| | App |
+|---|---|
+| <img src="lebenszeichen/bilder/icon-app.png" alt="App-Symbol von Lebenszeichen" width="56"> | **[Lebenszeichen](lebenszeichen/README.md)**<br>Meldet, wenn ein Gerät verstummt, nicht erreichbar ist oder seine Batterie leer wird. |
+| <img src="warp-charger/bilder/icon-app.png" alt="App-Symbol von WARP Charger" width="56"> | **[WARP Charger](warp-charger/README.md)**<br>Bindet WARP-Wallboxen und den WARP Energy Manager ein, direkt über dein Heimnetz. |
+| <img src="zendure-classic/bilder/icon-app.png" alt="App-Symbol von Zendure Classic" width="56"> | **[Zendure Classic](zendure-classic/README.md)**<br>Bindet ältere Zendure-Geräte ein, vor allem SolarFlow Hub 1200 und Hub 2000. Mit Umzug von der alten App „Zendure Classic Legacy“. |
+| <img src="tagesrhythmus/bilder/icon-app.png" alt="App-Symbol von Tagesrhythmus" width="56"> | **[Tagesrhythmus](tagesrhythmus/README.md)**<br>Lernt, wann du heimkommst, aufstehst oder schlafen gehst, und startet deine Flows rechtzeitig vorher. Mit Umzug von der alten App „Tagesrhythmus Legacy“. |
+| <img src="zaehlerportal/bilder/icon-app.png" alt="App-Symbol von Zählerportal" width="56"> | **[Zählerportal](zaehlerportal/README.md)**<br>Zeigt Heizung, Warmwasser und Kaltwasser deiner Wohnung Monat für Monat, aus dem PROHKA-Portal deines Messdienstes. Noch eine Testversion. |
+
+## Fragen und Hilfe
+
+Fragen kannst du im Homey-Forum stellen. Gibt es zu einer App ein Thema, steht der Link oben in ihrer Anleitung.
