@@ -10,7 +10,7 @@ Vous trouverez ici les guides des apps Homey d'**andresensoft**. Touchez une app
 | <img src="warp-charger/bilder/icon-app.png" alt="Icône de l'app WARP Charger" width="56"> | **[WARP Charger](warp-charger/README.en.md)**<br>Intègre les bornes de recharge WARP et le WARP Energy Manager, directement via votre réseau domestique. *Guide en anglais.* |
 | <img src="zendure-classic/bilder/icon-app.png" alt="Icône de l'app Zendure Classic" width="56"> | **[Zendure Classic](zendure-classic/README.md)**<br>Intègre les anciens appareils Zendure, surtout SolarFlow Hub 1200 et Hub 2000. Avec le passage depuis l'ancienne app « Zendure Classic Legacy ». *Guide en allemand.* |
 | <img src="tagesrhythmus/bilder/icon-app.png" alt="Icône de l'app Rythme quotidien" width="56"> | **[Rythme quotidien](tagesrhythmus/README.md)**<br>Apprend quand vous rentrez, vous levez ou vous couchez et démarre vos Flows à temps avant. Avec le passage depuis l'ancienne app « Rythme quotidien Legacy ». *Guide en allemand.* |
-| <img src="zaehlerportal/bilder/icon-app.png" alt="Icône de l'app Home Consumption" width="56"> | **[Home Consumption](zaehlerportal/README.md)**<br>Affiche le chauffage, l'eau chaude et l'eau froide de votre logement mois par mois, depuis le portail PROHKA de votre service de relevé. Encore une version de test. *Guide en allemand.* |
+| <img src="zaehlerportal/bilder/icon-app.png" alt="Icône de l'app Home Consumption" width="56"> | **[Home Consumption](zaehlerportal/README.en.md)**<br>Affiche le chauffage, l'eau chaude et l'eau froide de votre logement mois par mois, depuis le portail PROHKA de votre service de relevé. Encore une version de test. *Guide en anglais.* |
 
 ## Questions et aide
 

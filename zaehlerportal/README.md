@@ -4,6 +4,8 @@
 
 # Zählerportal für Homey – Anleitung
 
+🌐 **Deutsch** · [English](README.en.md)
+
 <img src="bilder/large.png" alt="Hand am Thermostat eines Heizkörpers, auf der Fensterbank steht Wasser" width="500">
 
 **Version 0.3.1** (Testversion) · Stand Dezember 2026 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
