@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Händer byter batteri i en fönsterkontakt" width="500">
 
-**Version 0.6.1** · December 2026 · [Appen i Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Frågor i forumet](https://community.homey.app/t/164267)
+**Version 0.6.2** · December 2026 · [Appen i Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Frågor i forumet](https://community.homey.app/t/164267)
 
 **Livstecken** säger till när en enhet tystnar, inte längre går att nå eller håller på att få slut på batteri. En fönsterkontakt med tomt batteri säger inte hej då, den bara tystnar. Appen lär sig för varje enhet hur länge den brukar vara tyst och hör bara av sig när det dröjer ovanligt länge.
 
@@ -486,6 +486,7 @@ Vänta några minuter och försök igen.
 
 ## 14. Nytt i de senaste versionerna
 
+- **0.6.2:** En krasch i 0.6.1 ungefär tio minuter efter start är åtgärdad.
 - **0.6.1:** Appen behöver mindre minne. Hantering och meddelanden är oförändrade.
 - **0.6.0:** [Semesterläget](#8-semesterläge) är nytt. Enheter från appar som Zigbee2MQTT skiljs åt efter modell.
 - **0.5.3:** Om flera enheter faller bort tillsammans kommer ett meddelande i stället för många. En omstart av Homey räknas inte längre som livstecken.

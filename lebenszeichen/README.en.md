@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Hands changing the battery of a window contact" width="500">
 
-**Version 0.6.1** · As of December 2026 · [App in the Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Questions in the forum](https://community.homey.app/t/164267)
+**Version 0.6.2** · As of December 2026 · [App in the Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Questions in the forum](https://community.homey.app/t/164267)
 
 **Sign of Life** tells you when a device goes silent, can no longer be reached or is running out of battery. A window contact with an empty battery does not say goodbye, it simply goes quiet. The app learns how long each device is normally silent and only speaks up when it takes unusually long.
 
@@ -486,6 +486,7 @@ Wait a few minutes and try again.
 
 ## 14. New in the latest versions
 
+- **0.6.2:** Fixed a crash of 0.6.1 about ten minutes after the start.
 - **0.6.1:** The app needs less memory. Operation and messages are unchanged.
 - **0.6.0:** [Holiday mode](#8-holiday-mode) is new. Devices from apps such as Zigbee2MQTT are told apart by model.
 - **0.5.3:** If several devices fail together, one message comes instead of many. A restart of Homey no longer counts as a sign of life.
