@@ -4,6 +4,8 @@
 
 # Zendure Classic für Homey – Anleitung
 
+🌐 **Deutsch** · [English](README.en.md) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md)
+
 <img src="bilder/icon-app.png" alt="App-Symbol von Zendure Classic: weißer Hub auf Grün" width="96">
 
 **Version 2.0.4** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.zendureclassic/) · [Fragen im Forum](https://community.homey.app/t/160740)
