@@ -1,5 +1,7 @@
 # Anleitungen für Homey-Apps
 
+🌐 **Deutsch** · [English](README.en.md) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Svenska](README.sv.md) · [Norsk](README.no.md) · [Dansk](README.da.md)
+
 Hier findest du die Anleitungen zu den Homey-Apps von **andresensoft**. Tippe auf eine App, um ihre Anleitung zu öffnen.
 
 | | App |

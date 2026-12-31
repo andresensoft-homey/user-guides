@@ -1,0 +1,17 @@
+# Guides for Homey apps
+
+🌐 [Deutsch](README.md) · **English** · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Svenska](README.sv.md) · [Norsk](README.no.md) · [Dansk](README.da.md)
+
+Here you will find the guides for the Homey apps by **andresensoft**. Tap an app to open its guide.
+
+| | App |
+|---|---|
+| <img src="lebenszeichen/bilder/icon-app.png" alt="Sign of Life app icon" width="56"> | **[Sign of Life](lebenszeichen/README.en.md)**<br>Tells you when a device goes silent, is unavailable or is running out of battery. |
+| <img src="warp-charger/bilder/icon-app.png" alt="WARP Charger app icon" width="56"> | **[WARP Charger](warp-charger/README.md)**<br>Connects WARP wallboxes and the WARP Energy Manager, directly over your home network. *Guide in German.* |
+| <img src="zendure-classic/bilder/icon-app.png" alt="Zendure Classic app icon" width="56"> | **[Zendure Classic](zendure-classic/README.md)**<br>Connects older Zendure devices, above all SolarFlow Hub 1200 and Hub 2000. With the move from the old app "Zendure Classic Legacy". *Guide in German.* |
+| <img src="tagesrhythmus/bilder/icon-app.png" alt="Daily Rhythm app icon" width="56"> | **[Daily Rhythm](tagesrhythmus/README.md)**<br>Learns when you come home, get up or go to bed and starts your Flows in good time beforehand. With the move from the old app "Daily Rhythm Legacy". *Guide in German.* |
+| <img src="zaehlerportal/bilder/icon-app.png" alt="Home Consumption app icon" width="56"> | **[Home Consumption](zaehlerportal/README.md)**<br>Shows heating, hot water and cold water for your home month by month, from the PROHKA portal of your metering service. Still a test version. *Guide in German.* |
+
+## Questions and help
+
+You can ask questions in the Homey forum. If there is a topic for an app, the link is at the top of its guide.

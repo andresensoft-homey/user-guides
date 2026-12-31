@@ -4,6 +4,9 @@
 
 # Lebenszeichen für Homey – Anleitung
 
+🌐 **Deutsch** · [English](README.en.md) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Svenska](README.sv.md) · [Norsk](README.no.md) · [Dansk](README.da.md)
+
+
 <img src="bilder/large.png" alt="Hände wechseln die Batterie eines Fensterkontakts" width="500">
 
 **Version 0.6.1** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Fragen im Forum](https://community.homey.app/t/164269)

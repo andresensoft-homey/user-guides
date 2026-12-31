@@ -1,0 +1,17 @@
+# Bruksanvisningar för Homey-appar
+
+🌐 [Deutsch](README.md) · [English](README.en.md) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Svenska** · [Norsk](README.no.md) · [Dansk](README.da.md)
+
+Här hittar du bruksanvisningarna till Homey-apparna från **andresensoft**. Tryck på en app för att öppna dess bruksanvisning.
+
+| | App |
+|---|---|
+| <img src="lebenszeichen/bilder/icon-app.png" alt="Appsymbolen för Livstecken" width="56"> | **[Livstecken](lebenszeichen/README.sv.md)**<br>Säger till när en enhet tystnar, inte går att nå eller håller på att få slut på batteri. |
+| <img src="warp-charger/bilder/icon-app.png" alt="Appsymbolen för WARP Charger" width="56"> | **[WARP Charger](warp-charger/README.md)**<br>Ansluter WARP-laddboxar och WARP Energy Manager, direkt via ditt hemnätverk. *Bruksanvisning på tyska.* |
+| <img src="zendure-classic/bilder/icon-app.png" alt="Appsymbolen för Zendure Classic" width="56"> | **[Zendure Classic](zendure-classic/README.md)**<br>Ansluter äldre Zendure-enheter, framför allt SolarFlow Hub 1200 och Hub 2000. Med flytten från den gamla appen ”Zendure Classic Legacy”. *Bruksanvisning på tyska.* |
+| <img src="tagesrhythmus/bilder/icon-app.png" alt="Appsymbolen för Dygnsrytm" width="56"> | **[Dygnsrytm](tagesrhythmus/README.md)**<br>Lär sig när du kommer hem, går upp eller lägger dig och startar dina Flows i god tid innan. Med flytten från den gamla appen ”Dygnsrytm Legacy”. *Bruksanvisning på tyska.* |
+| <img src="zaehlerportal/bilder/icon-app.png" alt="Appsymbolen för Home Consumption" width="56"> | **[Home Consumption](zaehlerportal/README.md)**<br>Visar värme, varmvatten och kallvatten för din bostad månad för månad, från PROHKA-portalen hos din mättjänst. Fortfarande en testversion. *Bruksanvisning på tyska.* |
+
+## Frågor och hjälp
+
+Frågor kan du ställa i Homey-forumet. Finns det en tråd om en app står länken högst upp i dess bruksanvisning.
