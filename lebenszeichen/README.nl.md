@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Handen vervangen de batterij van een raamcontact" width="500">
 
-**Versie 0.6.1** · Stand december 2026 · [App in de Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Vragen op het forum](https://community.homey.app/t/164267)
+**Versie 0.6.2** · Stand december 2026 · [App in de Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Vragen op het forum](https://community.homey.app/t/164267)
 
 **Levensteken** laat je weten wanneer een apparaat stilvalt, niet meer bereikbaar is of een lege batterij krijgt. Een raamcontact met een lege batterij meldt zich namelijk niet af, het zwijgt gewoon. De app leert voor elk apparaat hoe lang het normaal stil is en meldt zich pas als het ongewoon lang duurt.
 
@@ -486,6 +486,7 @@ Wacht een paar minuten en probeer het opnieuw.
 
 ## 14. Nieuw in de laatste versies
 
+- **0.6.2:** Een crash van 0.6.1 ongeveer tien minuten na de start is opgelost.
 - **0.6.1:** De app gebruikt minder geheugen. Bediening en meldingen zijn gelijk gebleven.
 - **0.6.0:** De [vakantiemodus](#8-vakantiemodus) is nieuw. Apparaten uit apps zoals Zigbee2MQTT worden naar model onderscheiden.
 - **0.5.3:** Vallen meerdere apparaten samen uit, dan komt er één melding in plaats van vele. Een herstart van Homey telt niet meer als levensteken.

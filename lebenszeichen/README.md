@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Hände wechseln die Batterie eines Fensterkontakts" width="500">
 
-**Version 0.6.1** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Fragen im Forum](https://community.homey.app/t/164269)
+**Version 0.6.2** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Fragen im Forum](https://community.homey.app/t/164269)
 
 **Lebenszeichen** sagt dir Bescheid, wenn ein Gerät verstummt, nicht mehr erreichbar ist oder seine Batterie leer wird. Ein Fensterkontakt mit leerer Batterie meldet sich nämlich nicht ab, er schweigt einfach. Die App lernt für jedes Gerät, wie lange es im Alltag still ist, und meldet sich erst, wenn es ungewöhnlich lange dauert.
 
@@ -486,6 +486,7 @@ Ein paar Minuten warten und erneut versuchen.
 
 ## 14. Neu in den letzten Versionen
 
+- **0.6.2:** Ein Absturz von 0.6.1 etwa zehn Minuten nach dem Start ist behoben.
 - **0.6.1:** Die App braucht weniger Arbeitsspeicher. Bedienung und Meldungen sind gleich geblieben.
 - **0.6.0:** Der [Urlaubsmodus](#8-urlaubsmodus) ist neu. Geräte aus Apps wie Zigbee2MQTT werden nach Modell unterschieden.
 - **0.5.3:** Fallen mehrere Geräte gemeinsam aus, kommt eine Meldung statt vieler. Ein Neustart von Homey zählt nicht mehr als Lebenszeichen.

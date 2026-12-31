@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Hænder skifter batteri i en vindueskontakt" width="500">
 
-**Version 0.6.1** · December 2026 · [Appen i Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Spørgsmål i forummet](https://community.homey.app/t/164267)
+**Version 0.6.2** · December 2026 · [Appen i Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Spørgsmål i forummet](https://community.homey.app/t/164267)
 
 **Livstegn** giver besked, når en enhed bliver stille, ikke længere kan nås eller er ved at løbe tør for batteri. En vindueskontakt med tomt batteri siger ikke farvel, den tier bare. Appen lærer for hver enhed, hvor længe den normalt er stille, og melder sig først, når det varer usædvanligt længe.
 
@@ -486,6 +486,7 @@ Vent et par minutter, og prøv igen.
 
 ## 14. Nyt i de seneste versioner
 
+- **0.6.2:** Et nedbrud i 0.6.1 cirka ti minutter efter start er rettet.
 - **0.6.1:** Appen bruger mindre hukommelse. Betjening og beskeder er uændrede.
 - **0.6.0:** [Ferietilstanden](#8-ferietilstand) er ny. Enheder fra apps som Zigbee2MQTT skelnes efter model.
 - **0.5.3:** Falder flere enheder ud sammen, kommer der én besked i stedet for mange. En genstart af Homey tæller ikke længere som livstegn.

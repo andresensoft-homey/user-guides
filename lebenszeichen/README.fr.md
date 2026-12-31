@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Des mains remplacent la batterie d'un contact de fenêtre" width="500">
 
-**Version 0.6.1** · État décembre 2026 · [App dans le Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Questions sur le forum](https://community.homey.app/t/164267)
+**Version 0.6.2** · État décembre 2026 · [App dans le Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Questions sur le forum](https://community.homey.app/t/164267)
 
 **Signe de vie** vous prévient quand un appareil devient silencieux, n'est plus joignable ou que sa batterie se vide. Un contact de fenêtre dont la batterie est vide ne dit pas au revoir, il se tait tout simplement. L'app apprend pour chaque appareil combien de temps il reste silencieux au quotidien et ne se manifeste que si cela dure inhabituellement longtemps.
 
@@ -486,6 +486,7 @@ Attendez quelques minutes et réessayez.
 
 ## 14. Nouveautés des dernières versions
 
+- **0.6.2 :** Le plantage de la 0.6.1 une dizaine de minutes après le démarrage est corrigé.
 - **0.6.1 :** L'app utilise moins de mémoire. L'utilisation et les messages restent identiques.
 - **0.6.0 :** Le [mode vacances](#8-mode-vacances) est nouveau. Les appareils d'apps comme Zigbee2MQTT sont distingués par modèle.
 - **0.5.3 :** Si plusieurs appareils tombent en panne ensemble, un seul message arrive au lieu de plusieurs. Un redémarrage de Homey ne compte plus comme signe de vie.

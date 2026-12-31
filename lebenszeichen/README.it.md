@@ -9,7 +9,7 @@
 
 <img src="bilder/large.png" alt="Mani che sostituiscono la batteria di un contatto finestra" width="500">
 
-**Versione 0.6.1** · Aggiornata a dicembre 2026 · [App nell'Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Domande nel forum](https://community.homey.app/t/164267)
+**Versione 0.6.2** · Aggiornata a dicembre 2026 · [App nell'Homey App Store](https://homey.app/a/com.andresensoft.signoflife/) · [Domande nel forum](https://community.homey.app/t/164267)
 
 **Segno di vita** ti avvisa quando un dispositivo diventa silenzioso, non è più raggiungibile o ha la batteria quasi scarica. Un contatto finestra con la batteria scarica non saluta, semplicemente tace. L'app impara per ogni dispositivo quanto a lungo resta silenzioso nell'uso quotidiano e si fa viva solo quando dura insolitamente a lungo.
 
@@ -486,6 +486,7 @@ Aspetta qualche minuto e riprova.
 
 ## 14. Novità delle ultime versioni
 
+- **0.6.2:** Corretto un blocco della 0.6.1 circa dieci minuti dopo l'avvio.
 - **0.6.1:** L'app usa meno memoria. L'uso e i messaggi restano uguali.
 - **0.6.0:** La [modalità vacanza](#8-modalità-vacanza) è nuova. I dispositivi di app come Zigbee2MQTT vengono distinti per modello.
 - **0.5.3:** Se più dispositivi si interrompono insieme, arriva un messaggio invece di tanti. Un riavvio di Homey non conta più come segno di vita.
