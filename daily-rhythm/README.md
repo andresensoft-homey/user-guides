@@ -4,6 +4,8 @@
 
 # Tagesrhythmus für Homey – Anleitung
 
+🌐 **Deutsch** · [English](README.en.md) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Svenska](README.sv.md) · [Norsk](README.no.md) · [Dansk](README.da.md)
+
 <img src="bilder/icon-app.png" alt="App-Symbol von Tagesrhythmus: Balken und Uhr auf Orange" width="96">
 
 **Version 2.1.0** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.dailyrhythm/) · [Fragen im Forum](https://community.homey.app/t/161783)
