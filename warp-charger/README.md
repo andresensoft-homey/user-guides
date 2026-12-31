@@ -4,6 +4,8 @@
 
 # WARP Charger für Homey – Anleitung
 
+🌐 **Deutsch** · [English](README.en.md)
+
 <img src="bilder/large.png" alt="E-Auto lädt an einer Wallbox vor einem Haus mit Solaranlage" width="500">
 
 **Version 2.0.3** · Stand Dezember 2026 · [App im Homey App Store](https://homey.app/a/com.andresensoft.warp/) · [Fragen im Forum](https://community.homey.app/t/160739)
@@ -65,7 +67,7 @@ Die App erkennst du an diesem Symbol:
     - **WARP Charger** für eine Wallbox
     - **WARP Energy Manager** für den Energy Manager
 3. Die App sucht im Netzwerk und zeigt gefundene Geräte an. Gerät auswählen.
-4. Wird dein Gerät nicht gefunden, wähle **„Manuell“** und gib die IP-Adresse oder den Hostnamen ein, z. B. `192.168.178.40`.
+4. Wird dein Gerät nicht gefunden, wähle **„Adresse manuell eingeben …“** und gib die IP-Adresse oder den Hostnamen ein, z. B. `192.168.178.40`.
 5. Ist im WARP-Webinterface eine Anmeldung aktiv, fragt die App nach **Benutzername und Passwort**.
 
 Hast du Wallbox **und** Energy Manager, füge beide hinzu. Die Reihenfolge ist egal.
