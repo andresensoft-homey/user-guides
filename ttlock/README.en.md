@@ -6,7 +6,7 @@
 
 🌐 [Deutsch](README.md) · **English**
 
-<img src="bilder/large.png" alt="Door lock with keypad and fingerprint reader on a green door" width="500">
+<img src="bilder/large.png" alt="Door lock with keypad and fingerprint reader on a green door, below it a yellow bar saying “Development paused”" width="500">
 
 **Version 0.1.0** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.ttlock/test/) · [Questions in the forum](https://community.homey.app/t/164354)
 

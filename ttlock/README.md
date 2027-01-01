@@ -6,7 +6,7 @@
 
 🌐 **Deutsch** · [English](README.en.md)
 
-<img src="bilder/large.png" alt="Türschloss mit Tastenfeld und Fingerabdruckleser an einer grünen Tür" width="500">
+<img src="bilder/large.png" alt="Türschloss mit Tastenfeld und Fingerabdruckleser an einer grünen Tür, darunter ein gelber Balken mit „Development paused“" width="500">
 
 **Version 0.1.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.ttlock/test/) · [Fragen im Forum](https://community.homey.app/t/164354)
 
