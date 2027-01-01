@@ -12,6 +12,7 @@ Hier vind je de handleidingen van de Homey-apps van **andresensoft**. Tik op een
 | <img src="daily-rhythm/bilder/icon-app.png" alt="App-symbool van Dagritme" width="56"> | **[Dagritme](daily-rhythm/README.nl.md)**<br>Leert wanneer je thuiskomt, opstaat of gaat slapen en start je Flows op tijd vooraf. Met de overstap van de oude app "Dagritme Legacy". |
 | <img src="home-consumption/bilder/icon-app.png" alt="App-symbool van Home Consumption" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Toont verwarming, warm water en koud water van je woning per maand, uit het PROHKA-portaal van je meetdienst. Nog een testversie. *Handleiding in het Engels.* |
 | <img src="ttlock/bilder/icon-app.png" alt="App-symbool van TTLock" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Vergrendelt en ontgrendelt deursloten met TTLock-techniek en start Flows wanneer iemand de deur ontgrendelt. Nog een testversie. *Handleiding in het Engels.* |
+| <img src="alarm-clock/bilder/icon-app.png" alt="App-symbool van Alarm Clock" width="56"> | **[Alarm Clock](alarm-clock/README.en.md)**<br>Zet de wekkers van Homey in je dashboard en in Flows en slaat ze zo nodig één keer over. Nog een testversie. *Handleiding in het Engels.* |
 
 ## Vragen en hulp
 

@@ -12,6 +12,7 @@ Hier findest du die Anleitungen zu den Homey-Apps von **andresensoft**. Tippe au
 | <img src="daily-rhythm/bilder/icon-app.png" alt="App-Symbol von Tagesrhythmus" width="56"> | **[Tagesrhythmus](daily-rhythm/README.md)**<br>Lernt, wann du heimkommst, aufstehst oder schlafen gehst, und startet deine Flows rechtzeitig vorher. Mit Umzug von der alten App „Tagesrhythmus Legacy“. |
 | <img src="home-consumption/bilder/icon-app.png" alt="App-Symbol von Zählerportal" width="56"> | **[Zählerportal](home-consumption/README.md)**<br>Zeigt Heizung, Warmwasser und Kaltwasser deiner Wohnung Monat für Monat, aus dem PROHKA-Portal deines Messdienstes. Noch eine Testversion. |
 | <img src="ttlock/bilder/icon-app.png" alt="App-Symbol von TTLock" width="56"> | **[TTLock](ttlock/README.md)**<br>Schließt Türschlösser mit TTLock-Technik auf und zu und startet Flows, wenn jemand aufschließt. Noch eine Testversion. |
+| <img src="alarm-clock/bilder/icon-app.png" alt="App-Symbol von Wecker" width="56"> | **[Wecker](alarm-clock/README.md)**<br>Stellt Homeys Wecker im Dashboard und in Flows und lässt sie bei Bedarf einmal aus. Noch eine Testversion. |
 
 ## Fragen und Hilfe
 

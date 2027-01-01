@@ -12,6 +12,7 @@ Her finner du brukerveiledningene til Homey-appene fra **andresensoft**. Trykk p
 | <img src="daily-rhythm/bilder/icon-app.png" alt="Appsymbolet for Døgnrytme" width="56"> | **[Døgnrytme](daily-rhythm/README.no.md)**<br>Lærer når du kommer hjem, står opp eller legger deg, og starter dine Flows i god tid før. Med flyttingen fra den gamle appen «Døgnrytme Legacy». |
 | <img src="home-consumption/bilder/icon-app.png" alt="Appsymbolet for Home Consumption" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Viser oppvarming, varmtvann og kaldtvann for boligen din måned for måned, fra PROHKA-portalen til måletjenesten din. Fortsatt en testversjon. *Veiledning på engelsk.* |
 | <img src="ttlock/bilder/icon-app.png" alt="Appsymbolet for TTLock" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Låser og låser opp dørlåser med TTLock-teknikk og starter Flows når noen låser opp døren. Fortsatt en testversjon. *Veiledning på engelsk.* |
+| <img src="alarm-clock/bilder/icon-app.png" alt="Appsymbolet for Alarm Clock" width="56"> | **[Alarm Clock](alarm-clock/README.en.md)**<br>Stiller Homeys vekkerklokker på dashbordet og i Flows og hopper over dem én gang ved behov. Fortsatt en testversjon. *Veiledning på engelsk.* |
 
 ## Spørsmål og hjelp
 

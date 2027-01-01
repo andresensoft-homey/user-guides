@@ -12,6 +12,7 @@ Aquí encontrarás las guías de las apps para Homey de **andresensoft**. Toca u
 | <img src="daily-rhythm/bilder/icon-app.png" alt="Icono de la app Ritmo diario" width="56"> | **[Ritmo diario](daily-rhythm/README.es.md)**<br>Aprende cuándo llegas a casa, te levantas o te acuestas e inicia tus Flows con antelación. Con el traslado desde la app antigua «Ritmo diario Legacy». |
 | <img src="home-consumption/bilder/icon-app.png" alt="Icono de la app Home Consumption" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Muestra la calefacción, el agua caliente y el agua fría de tu vivienda mes a mes, desde el portal PROHKA de tu servicio de medición. Todavía es una versión de prueba. *Guía en inglés.* |
 | <img src="ttlock/bilder/icon-app.png" alt="Icono de la app TTLock" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Bloquea y desbloquea cerraduras con tecnología TTLock e inicia Flows cuando alguien desbloquea la puerta. Todavía es una versión de prueba. *Guía en inglés.* |
+| <img src="alarm-clock/bilder/icon-app.png" alt="Icono de la app Alarm Clock" width="56"> | **[Alarm Clock](alarm-clock/README.en.md)**<br>Ajusta las alarmas de Homey en tu panel y en los Flows y las omite una vez si hace falta. Todavía es una versión de prueba. *Guía en inglés.* |
 
 ## Preguntas y ayuda
 

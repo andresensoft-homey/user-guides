@@ -12,6 +12,7 @@ Here you will find the guides for the Homey apps by **andresensoft**. Tap an app
 | <img src="daily-rhythm/bilder/icon-app.png" alt="Daily Rhythm app icon" width="56"> | **[Daily Rhythm](daily-rhythm/README.en.md)**<br>Learns when you come home, get up or go to bed and starts your Flows in good time beforehand. With the move from the old app "Daily Rhythm Legacy". |
 | <img src="home-consumption/bilder/icon-app.png" alt="Home Consumption app icon" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Shows heating, hot water and cold water for your home month by month, from the PROHKA portal of your metering service. Still a test version. |
 | <img src="ttlock/bilder/icon-app.png" alt="TTLock app icon" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Locks and unlocks door locks with TTLock electronics and starts Flows when someone unlocks the door. Still a test version. |
+| <img src="alarm-clock/bilder/icon-app.png" alt="Alarm Clock app icon" width="56"> | **[Alarm Clock](alarm-clock/README.en.md)**<br>Sets Homey's alarms on your dashboard and in Flows and skips them once when needed. Still a test version. |
 
 ## Questions and help
 
