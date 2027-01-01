@@ -12,6 +12,8 @@
 
 With **TTLock** you lock and unlock door locks with TTLock electronics from Homey. You see whether the door is locked and how full the batteries are. And you start Flows when someone unlocks the door, with the name and whether it was a fingerprint, passcode or card. Many brands use these electronics. If you control your lock with the app “TTLock”, it is the right one.
 
+> ⚠️ **Development paused (1 January 2027):** There already is another app for TTLock, [TTLock Guard](https://homey.app/en-us/app/com.gpm.ttlock/test/), also a test version, which can do more according to its description. New features and fixes are not planned here for now. Read more [in the forum](https://community.homey.app/t/164354).
+
 > ⚠️ **First test version:** So far the app has only been tested with a simulated lock, not with a real one. Take your time testing while you have a key in your hand.
 
 > ℹ️ **Note:** This app is unofficial and not made by TTLock.

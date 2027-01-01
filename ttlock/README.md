@@ -12,6 +12,8 @@
 
 Mit **TTLock** schließt du Türschlösser mit TTLock-Technik über Homey auf und zu. Du siehst, ob abgeschlossen ist und wie voll die Batterien sind. Und du startest Flows, wenn jemand aufschließt, mit Namen und ob es Fingerabdruck, Code oder Karte war. Viele Marken nutzen diese Technik. Steuerst du dein Schloss mit der App „TTLock“, passt es.
 
+> ⚠️ **Entwicklung pausiert (1. Januar 2027):** Für TTLock gibt es schon die App [TTLock Guard](https://homey.app/de-de/app/com.gpm.ttlock/test/), auch eine Testversion, die laut Beschreibung mehr kann. Neue Funktionen und Korrekturen sind hier vorerst nicht geplant. Mehr dazu [im Forum](https://community.homey.app/t/164354).
+
 > ⚠️ **Erste Testversion:** Bisher ist die App nur mit einem nachgebauten Schloss getestet, noch nicht mit einem echten. Teste in Ruhe, solange du einen Schlüssel in der Hand hast.
 
 > ℹ️ **Hinweis:** Die App ist inoffiziell und stammt nicht von TTLock.
