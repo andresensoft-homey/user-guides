@@ -11,6 +11,7 @@ Vous trouverez ici les guides des apps Homey d'**andresensoft**. Touchez une app
 | <img src="zendure-classic/bilder/icon-app.png" alt="Icône de l'app Zendure Classic" width="56"> | **[Zendure Classic](zendure-classic/README.fr.md)**<br>Intègre les anciens appareils Zendure, surtout SolarFlow Hub 1200 et Hub 2000. Avec le passage depuis l'ancienne app « Zendure Classic Legacy ». |
 | <img src="daily-rhythm/bilder/icon-app.png" alt="Icône de l'app Rythme quotidien" width="56"> | **[Rythme quotidien](daily-rhythm/README.fr.md)**<br>Apprend quand vous rentrez, vous levez ou vous couchez et démarre vos Flows à temps avant. Avec le passage depuis l'ancienne app « Rythme quotidien Legacy ». |
 | <img src="home-consumption/bilder/icon-app.png" alt="Icône de l'app Home Consumption" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Affiche le chauffage, l'eau chaude et l'eau froide de votre logement mois par mois, depuis le portail PROHKA de votre service de relevé. Encore une version de test. *Guide en anglais.* |
+| <img src="ttlock/bilder/icon-app.png" alt="Icône de l'app TTLock" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Verrouille et déverrouille les serrures équipées de TTLock et lance des Flows quand quelqu'un déverrouille la porte. Encore une version de test. *Guide en anglais.* |
 
 ## Questions et aide
 

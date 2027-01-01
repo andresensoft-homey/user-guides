@@ -11,6 +11,7 @@ Her finder du brugervejledningerne til Homey-apps fra **andresensoft**. Tryk på
 | <img src="zendure-classic/bilder/icon-app.png" alt="Appsymbolet for Zendure Classic" width="56"> | **[Zendure Classic](zendure-classic/README.en.md)**<br>Forbinder ældre Zendure-enheder, især SolarFlow Hub 1200 og Hub 2000. Med flytningen fra den gamle app »Zendure Classic Legacy«. *Vejledning på engelsk.* |
 | <img src="daily-rhythm/bilder/icon-app.png" alt="Appsymbolet for Døgnrytme" width="56"> | **[Døgnrytme](daily-rhythm/README.da.md)**<br>Lærer, hvornår du kommer hjem, står op eller går i seng, og starter dine Flows i god tid før. Med flytningen fra den gamle app »Døgnrytme Legacy«. |
 | <img src="home-consumption/bilder/icon-app.png" alt="Appsymbolet for Home Consumption" width="56"> | **[Home Consumption](home-consumption/README.en.md)**<br>Viser varme, varmt vand og koldt vand for din bolig måned for måned, fra PROHKA-portalen hos din måletjeneste. Stadig en testversion. *Vejledning på engelsk.* |
+| <img src="ttlock/bilder/icon-app.png" alt="Appsymbolet for TTLock" width="56"> | **[TTLock](ttlock/README.en.md)**<br>Låser og låser op for dørlåse med TTLock-teknik og starter Flows, når nogen låser døren op. Stadig en testversion. *Vejledning på engelsk.* |
 
 ## Spørgsmål og hjælp
 
