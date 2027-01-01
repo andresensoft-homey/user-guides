@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Hand am Thermostat eines Heizkörpers, auf der Fensterbank steht Wasser" width="500">
 
-**Version 0.4.1** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
+**Version 0.4.2** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
 
 **Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Bisher geht das mit **PROHKA-Portalen** und mit dem **uVI-Portal von BFW**.
 
@@ -291,6 +291,7 @@ Die Diagnose zeigt nur, wie das Portal und die PDF aufgebaut waren. Verbrauchswe
 
 ## 13. Neu in den letzten Versionen
 
+- **0.4.2:** Behoben: Bei BFW konnte die App die monatliche PDF noch nicht öffnen.
 - **0.4.1:** Behoben: Bei BFW konnte die App im Portal keinen Monat auswählen und zeigte keine Werte.
 - **0.4.0:** Neu ist das uVI-Portal von BFW (www.bfwka.de). Die App liest Heizung und Warmwasser aus der monatlichen PDF. In den Einstellungen gibt es einen Knopf zur Anleitung.
 - **0.3.1:** Link zum Forum auf der Seite der App. Auf Englisch heißt sie „Home Consumption“.
