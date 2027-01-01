@@ -8,11 +8,11 @@
 
 <img src="bilder/large.png" alt="Hand on the thermostat of a radiator, a glass of water on the windowsill" width="500">
 
-**Version 0.3.1** (test version) · As of December 2026 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
+**Version 0.4.0** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
 
-**Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals**.
+**Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals** and with the **uVI portal of BFW**.
 
-> ℹ️ **Please note:** The app is unofficial and is made neither by PROHKA nor by a metering service. It only shows what the portal says. Only the figures of your metering service count for the bill.
+> ℹ️ **Please note:** The app is unofficial and is made neither by PROHKA nor by BFW or any other metering service. It only shows what the portal says. Only the figures of your metering service count for the bill.
 
 ## Contents
 
@@ -37,8 +37,8 @@ You can tap the pictures to see them larger.
 ## 1. Requirements
 
 - **Homey Pro** with Homey 12.4.5 or newer
-- Access to the **portal of your metering service**. Its address ends in **prohka-cloud.de**. You find it in the message the metering service sends you about new consumption values.
-- The **email address** and the **code** you use to sign in there in your browser
+- Access to the **portal of your metering service**. Its address ends in **prohka-cloud.de** or is **www.bfwka.de**. You find it in the message the metering service sends you about new consumption values.
+- The **email address** and the **code** or **password** you use to sign in there in your browser
 
 > 💡 First sign in to the portal once in your browser. If that works and you see your values, the app has everything it needs as well.
 
@@ -68,17 +68,19 @@ The app is available in German and English. In German it is called "Zählerporta
 ## 3. Entering your credentials
 
 1. In the Homey app, open **More → Apps → Home Consumption → Settings**.
-2. Under **Access to the portal**, enter the link, the email address and the code.
+2. Under **Access to the portal**, enter the link, the email address and the code or password.
 3. Tap **Save**.
-4. Tap **Fetch now**. The button appears further up once you have saved. After a short while your values are shown there.
+4. Tap **Fetch now**. The button appears further up once you have saved. After a short while your values are shown there. With BFW, the app reads up to twelve PDFs the first time, which can take a moment.
 
-<img src="bilder/settings-access.png" alt="Access to the portal: link, email address, code and day of the fetch" width="320">
+<img src="bilder/en/settings-access.png" alt="Access to the portal: link, email address, code or password and day of the fetch" width="320">
 
-- **Link to the portal:** The home page is enough, just as it is given in the message from your metering service. The app finds your flat by itself after signing in.
-- **Code:** It is no longer shown once saved. If you only want to change something else, leave the field empty and the old code stays.
+- **Link to the portal:** The home page is enough, just as it is given in the message from your metering service. The app finds your flat by itself after signing in. For BFW it is **https://www.bfwka.de**.
+- **Code or password:** It is no longer shown once saved. If you only want to change something else, leave the field empty and the old entry stays.
 - **Fetch on day of the month:** see [chapter 8](#8-when-the-app-fetches-the-values).
 
-> ⚠️ Treat the code like a password. It stays on your Homey and is only sent to the portal. Never post it in the forum.
+> ⚠️ Code and password stay on your Homey and are only sent to the portal. Never post them in the forum.
+
+> 💡 The **Guide** button at the very top of the settings opens this page.
 
 [↑ Contents](#contents)
 
@@ -95,6 +97,8 @@ The app only knows your types of consumption after the first successful fetch. T
 | <img src="bilder/device-hot-water.png" alt="Hot water icon: drop with steam" width="48"> | **Hot water** |
 | <img src="bilder/device-cold-water.png" alt="Cold water icon: drop with snowflake" width="48"> | **Cold water** |
 
+Cold water is only available if it is in the portal. With BFW it is missing so far.
+
 You do not have to add devices. The settings page and the widget work without them.
 
 [↑ Contents](#contents)
@@ -108,7 +112,7 @@ You do not have to add devices. The settings page and the widget work without th
 | **Year so far** | total from January up to this month |
 | **Year vs. last year** | change compared with the same months of last year in percent. Minus means: less used. |
 
-Heating and hot water are shown in **kWh**, cold water in **m³**, just as in the portal.
+Heating and hot water are shown in **kWh**, cold water in **m³**, just as in the portal. With BFW they are kWh equivalents, which the metering service calculates from the heat cost allocators.
 
 - **New only once a month:** The portal provides monthly values, not current meter readings.
 - **Not in Homey Energy:** The devices do not appear there on purpose. One value per month does not fit the daily values in Homey Energy.
@@ -121,15 +125,15 @@ Heating and hot water are shown in **kWh**, cold water in **m³**, just as in th
 
 Under **More → Apps → Home Consumption → Settings** you see a chart with twelve months for each type of consumption. The pictures show made-up values.
 
-<img src="bilder/settings-values.png" alt="Settings page: heating with last month, year so far and chart" width="320">
+<img src="bilder/en/settings-values.png" alt="Settings page: heating with last month, year so far and chart" width="320">
 
 - The last complete month is on the **left**, the total of the year up to then on the **right**. Below you see the difference from the same period last year. Green means less, yellow means more.
 - **Chart:** Blue is the current year, grey is last year. A light bar is the current month, which does not count yet.
 - **Tapping a month** shows both values below the chart.
-- **Reading in the portal** is the date of the last meter reading.
+- **Reading in the portal** is the date of the last meter reading, with BFW the end of the last month that has a PDF.
 - **All months** opens a table with both years.
 
-<img src="bilder/settings-months.png" alt="All months table with two years" width="320">
+<img src="bilder/en/settings-months.png" alt="All months table with two years" width="320">
 
 [↑ Contents](#contents)
 
@@ -142,7 +146,7 @@ The **Consumption by month** widget shows one type of consumption with a chart a
 
 To see all three, add the widget three times.
 
-<img src="bilder/widget.png" alt="Heating widget with October tapped" width="320">
+<img src="bilder/en/widget.png" alt="Heating widget with October tapped" width="320">
 
 Tap a month to see its values. In the picture it is October.
 
@@ -155,11 +159,12 @@ The app fetches the values by itself **once a month**, on the day you set, from 
 > 💡 Choose a day on which the new values are already in the portal, so a few days after the message from your metering service.
 
 - **If a fetch fails,** the app tries again the next day, at most three times a month.
+- **If the PDF for the last month is not there yet with BFW,** the app looks again every three days, at most three times a month.
 - **If the portal rejects the sign-in,** the app only tries again once you have changed the credentials. This keeps your access from being blocked because of failed attempts.
-- In both cases you get a notification in Homey's **timeline** if the app cannot continue by itself.
+- If the fetch still fails after that or the sign-in was rejected, you get a notification in Homey's **timeline**.
 - **Manually:** **Fetch now** in the app settings. More than once a month usually brings nothing new.
 
-**Earlier months:** The portal only shows the current and the previous year. What the app has fetched once stays stored, even if it disappears from the portal. If the portal corrects a value, the app takes it over with the next fetch.
+**Earlier months:** PROHKA portals only show the current and the previous year. With BFW, the app reads the last twelve PDFs, each of which also names the same month of last year. What the app has fetched once stays stored, even if it disappears from the portal. If the portal corrects a value, the app takes it over with the next fetch.
 
 [↑ Contents](#contents)
 
@@ -167,7 +172,7 @@ The app fetches the values by itself **once a month**, on the day you set, from 
 
 Sometimes the portal shows a value for a month that is a thousand times too high. The app recognises this and does not count it, neither in the total nor in the comparison.
 
-<img src="bilder/widget-implausible.png" alt="Hot water widget: an exclamation mark instead of the bar for August" width="320">
+<img src="bilder/en/widget-implausible.png" alt="Hot water widget: an exclamation mark instead of the bar for August" width="320">
 
 - The chart then shows **!** instead of a bar, the table says "implausible".
 - Below it you see which month is missing, e.g. "Without August 2026".
@@ -182,6 +187,7 @@ As soon as the portal corrects the value, it counts after the next fetch. If it 
 - The app stores **the link, email address, code and consumption values** only on your Homey.
 - It can **only sign in** to the portal you entered. If the portal redirects to a different address, the app stops.
 - **Delete credentials** removes the link, email address and code. The values stay visible, nothing is fetched any more.
+- **PDFs from BFW** are read directly on your Homey. The app only keeps the consumption values, not the file, your name or your address.
 - **To delete everything:** uninstall the app.
 
 [↑ Contents](#contents)
@@ -193,14 +199,14 @@ Tap a question to see the answer.
 <details>
 <summary><b>"This link does not fit"</b></summary>
 
-Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de**. The app does not know any other portals yet.
+Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de** or be **https://www.bfwka.de**. The app does not know any other portals yet.
 
 </details>
 
 <details>
 <summary><b>"The portal rejected the sign-in"</b></summary>
 
-Check your email address and code, ideally by signing in with your browser. Enter both again, tap **Save** and then **Fetch now**. Until then the app does not try by itself.
+Check your email address and code or password, ideally by signing in with your browser. Enter both again, tap **Save** and then **Fetch now**. Until then the app does not try by itself.
 
 </details>
 
@@ -222,6 +228,13 @@ This is usually due to the portal or your internet connection. For the monthly f
 <summary><b>"No consumption values were found on the page" or "did not answer as expected"</b></summary>
 
 Check in your browser whether your values are there. If they are, the portal may have changed. In that case, send the diagnosis to the forum ([chapter 12](#12-diagnosis-and-help)).
+
+</details>
+
+<details>
+<summary><b>"The app could not reliably read the newest PDF in the portal"</b></summary>
+
+This only concerns BFW. The app looks in the PDF for the months and for "Heizung" (heating) and "Warmwasser" (hot water), small changes do not matter. If the figures do not fit together or the PDF is built completely differently, it takes over nothing, so that no wrong values appear. Your previous values stay. In that case, send the diagnosis to the forum ([chapter 12](#12-diagnosis-and-help)).
 
 </details>
 
@@ -249,7 +262,7 @@ The app leaves out the current month and implausible months, while the portal in
 <details>
 <summary><b>All values are gone after I changed the link</b></summary>
 
-With a different portal or a different flat, the app starts over so that nothing gets mixed up. **Fetch now** gets the values of the new flat.
+With a different portal or a different flat, with BFW also with a different email address, the app starts over so that nothing gets mixed up. **Fetch now** gets the values of the new flat.
 
 </details>
 
@@ -272,12 +285,13 @@ Ask in the [Homey forum](https://community.homey.app/t/164322) (the topic is in 
 2. Tap **Show diagnosis** at the very bottom.
 3. Copy the text and paste it into the forum. Add a note about what happened.
 
-The diagnosis only shows how the portal was built. It does not contain consumption values, names, addresses or credentials.
+The diagnosis only shows how the portal and the PDF were built. It does not contain consumption values, names, addresses or credentials.
 
 [↑ Contents](#contents)
 
 ## 13. New in the latest versions
 
+- **0.4.0:** New is the uVI portal of BFW (www.bfwka.de). The app reads heating and hot water from the monthly PDF. The settings have a button that opens the guide.
 - **0.3.1:** Link to the forum on the page of the app. In English it is called "Home Consumption".
 - **0.3.0:** First version under the name "Zählerportal". It replaces "PROHKA Verbrauch".
 

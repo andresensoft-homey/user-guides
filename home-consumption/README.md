@@ -8,11 +8,11 @@
 
 <img src="bilder/large.png" alt="Hand am Thermostat eines Heizkörpers, auf der Fensterbank steht Wasser" width="500">
 
-**Version 0.3.1** (Testversion) · Stand Dezember 2026 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
+**Version 0.4.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
 
-**Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Bisher geht das mit **PROHKA-Portalen**.
+**Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Bisher geht das mit **PROHKA-Portalen** und mit dem **uVI-Portal von BFW**.
 
-> ℹ️ **Hinweis:** Die App ist inoffiziell und stammt weder von PROHKA noch von einem Messdienst. Sie zeigt nur an, was im Portal steht. Für die Abrechnung gelten allein die Zahlen deines Messdienstes.
+> ℹ️ **Hinweis:** Die App ist inoffiziell und stammt weder von PROHKA noch von BFW oder einem anderen Messdienst. Sie zeigt nur an, was im Portal steht. Für die Abrechnung gelten allein die Zahlen deines Messdienstes.
 
 ## Inhalt
 
@@ -37,8 +37,8 @@ Bilder kannst du antippen, um sie größer zu sehen.
 ## 1. Voraussetzungen
 
 - **Homey Pro** mit Homey 12.4.5 oder neuer
-- Ein Zugang zum **Portal deines Messdienstes**. Seine Adresse endet auf **prohka-cloud.de**. Sie steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
-- Die **E-Mail-Adresse** und der **Code**, mit denen du dich dort im Browser anmeldest
+- Ein Zugang zum **Portal deines Messdienstes**. Seine Adresse endet auf **prohka-cloud.de** oder lautet **www.bfwka.de**. Sie steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
+- Die **E-Mail-Adresse** und der **Code** oder das **Passwort**, mit denen du dich dort im Browser anmeldest
 
 > 💡 Melde dich zuerst einmal im Browser am Portal an. Klappt es dort und siehst du deine Werte, hat auch die App alles, was sie braucht.
 
@@ -68,17 +68,19 @@ Die App gibt es auf Deutsch und Englisch. Auf Englisch heißt sie „Home Consum
 ## 3. Zugangsdaten eintragen
 
 1. In der Homey-App **Mehr → Apps → Zählerportal → Einstellungen** öffnen.
-2. Unter **Zugang zum Portal** den Link, die E-Mail-Adresse und den Code eintragen.
+2. Unter **Zugang zum Portal** den Link, die E-Mail-Adresse und den Code oder das Passwort eintragen.
 3. **Speichern** tippen.
-4. **Jetzt abrufen** tippen. Der Knopf erscheint nach dem Speichern weiter oben. Nach kurzer Zeit stehen dort deine Werte.
+4. **Jetzt abrufen** tippen. Der Knopf erscheint nach dem Speichern weiter oben. Nach kurzer Zeit stehen dort deine Werte. Bei BFW liest die App beim ersten Mal bis zu zwölf PDFs, das kann etwas dauern.
 
-<img src="bilder/settings-access.png" alt="Zugang zum Portal: Link, E-Mail-Adresse, Code und Tag des Abrufs" width="320">
+<img src="bilder/settings-access.png" alt="Zugang zum Portal: Link, E-Mail-Adresse, Code oder Passwort und Tag des Abrufs" width="320">
 
-- **Link zum Portal:** Es reicht die Startseite, so wie sie in der Nachricht des Messdienstes steht. Die App sucht deine Wohnung nach der Anmeldung selbst.
-- **Code:** Er wird nach dem Speichern nicht mehr angezeigt. Willst du nur etwas anderes ändern, lass das Feld leer, dann bleibt der alte Code.
+- **Link zum Portal:** Es reicht die Startseite, so wie sie in der Nachricht des Messdienstes steht. Die App sucht deine Wohnung nach der Anmeldung selbst. Bei BFW ist es **https://www.bfwka.de**.
+- **Code oder Passwort:** Es wird nach dem Speichern nicht mehr angezeigt. Willst du nur etwas anderes ändern, lass das Feld leer, dann bleibt der alte Eintrag.
 - **Abruf am Tag des Monats:** siehe [Kapitel 8](#8-wann-die-app-abruft).
 
-> ⚠️ Behandle den Code wie ein Passwort. Er bleibt auf deinem Homey und geht nur an das Portal. Poste ihn nie im Forum.
+> ⚠️ Code und Passwort bleiben auf deinem Homey und gehen nur an das Portal. Poste sie nie im Forum.
+
+> 💡 Ganz oben in den Einstellungen öffnet der Knopf **Anleitung** diese Seite.
 
 [↑ Zum Inhalt](#inhalt)
 
@@ -95,6 +97,8 @@ Erst wenn der erste Abruf geklappt hat, kennt die App deine Verbrauchsarten. Dan
 | <img src="bilder/device-hot-water.png" alt="Symbol Warmwasser: Tropfen mit Dampf" width="48"> | **Warmwasser** |
 | <img src="bilder/device-cold-water.png" alt="Symbol Kaltwasser: Tropfen mit Schneeflocke" width="48"> | **Kaltwasser** |
 
+Kaltwasser gibt es nur, wenn es im Portal steht. Bei BFW fehlt es bisher.
+
 Geräte sind nicht Pflicht. Die Einstellungsseite und das Widget funktionieren auch ohne sie.
 
 [↑ Zum Inhalt](#inhalt)
@@ -108,7 +112,7 @@ Geräte sind nicht Pflicht. Die Einstellungsseite und das Widget funktionieren a
 | **Jahr bisher** | Summe von Januar bis zu diesem Monat |
 | **Jahr zum Vorjahr** | Änderung gegenüber denselben Monaten des Vorjahrs in Prozent. Minus heißt: weniger verbraucht. |
 
-Heizung und Warmwasser stehen in **kWh**, Kaltwasser in **m³**, so wie im Portal.
+Heizung und Warmwasser stehen in **kWh**, Kaltwasser in **m³**, so wie im Portal. Bei BFW sind es kWh-Äquivalente, die der Messdienst aus den Heizkostenverteilern berechnet.
 
 - **Nur einmal im Monat neu:** Das Portal liefert Monatswerte, keine aktuellen Zählerstände.
 - **Nicht in Homey Energie:** Die Geräte erscheinen dort absichtlich nicht. Ein Wert im Monat passt nicht zu den Tageswerten in Homey Energie.
@@ -126,7 +130,7 @@ Unter **Mehr → Apps → Zählerportal → Einstellungen** siehst du für jede 
 - **Links** steht der letzte vollständige Monat, **rechts** die Summe des Jahres bis dahin. Darunter siehst du den Unterschied zum gleichen Zeitraum im Vorjahr. Grün heißt weniger, Gelb mehr.
 - **Diagramm:** Blau ist das laufende Jahr, Grau das Vorjahr. Ein heller Balken ist der laufende Monat, der noch nicht mitzählt.
 - **Einen Monat antippen** zeigt beide Werte unter dem Diagramm.
-- **Stand im Portal** ist das Datum der letzten Ablesung.
+- **Stand im Portal** ist das Datum der letzten Ablesung, bei BFW das Ende des letzten Monats, für den es eine PDF gibt.
 - **Alle Monate** klappt eine Tabelle mit beiden Jahren auf.
 
 <img src="bilder/settings-months.png" alt="Tabelle Alle Monate mit zwei Jahren" width="320">
@@ -155,11 +159,12 @@ Die App ruft **einmal im Monat** von selbst ab, am eingestellten Tag ab 6 Uhr. W
 > 💡 Wähle einen Tag, an dem die neuen Werte schon im Portal stehen, also ein paar Tage nach der Nachricht deines Messdienstes.
 
 - **Klappt ein Abruf nicht,** versucht es die App am nächsten Tag wieder, höchstens dreimal im Monat.
+- **Fehlt bei BFW die PDF für den letzten Monat noch,** sieht die App alle drei Tage wieder nach, höchstens dreimal im Monat.
 - **Lehnt das Portal die Anmeldung ab,** versucht sie es erst wieder, wenn du die Zugangsdaten geändert hast. So wird dein Zugang nicht wegen falscher Versuche gesperrt.
-- In beiden Fällen bekommst du eine Mitteilung in der **Zeitleiste** von Homey, wenn die App von selbst nicht weiterkommt.
+- Klappt der Abruf auch dann nicht oder ist die Anmeldung abgelehnt, bekommst du eine Mitteilung in der **Zeitleiste** von Homey.
 - **Von Hand:** **Jetzt abrufen** in den App-Einstellungen. Mehr als einmal im Monat bringt meist nichts Neues.
 
-**Frühere Monate:** Das Portal zeigt nur das laufende und das vorige Jahr. Was die App einmal geholt hat, bleibt gespeichert, auch wenn es im Portal verschwindet. Korrigiert das Portal einen Wert, übernimmt ihn die App beim nächsten Abruf.
+**Frühere Monate:** PROHKA-Portale zeigen nur das laufende und das vorige Jahr. Bei BFW liest die App die letzten zwölf PDFs, in jeder steht auch der gleiche Monat des Vorjahrs. Was die App einmal geholt hat, bleibt gespeichert, auch wenn es im Portal verschwindet. Korrigiert das Portal einen Wert, übernimmt ihn die App beim nächsten Abruf.
 
 [↑ Zum Inhalt](#inhalt)
 
@@ -182,6 +187,7 @@ Sobald das Portal den Wert korrigiert, zählt er nach dem nächsten Abruf mit. B
 - **Link, E-Mail-Adresse, Code und Verbrauchswerte** speichert die App nur auf deinem Homey.
 - **Anmelden** kann sie sich nur am Portal, das du eingetragen hast. Leitet es auf eine fremde Adresse um, bricht sie ab.
 - **Zugangsdaten löschen** entfernt Link, E-Mail-Adresse und Code. Die Werte bleiben sichtbar, abgerufen wird nichts mehr.
+- **PDFs von BFW** liest die App direkt auf deinem Homey. Sie merkt sich nur die Verbrauchswerte, nicht die Datei, deinen Namen oder deine Adresse.
 - **Alles löschen:** die App deinstallieren.
 
 [↑ Zum Inhalt](#inhalt)
@@ -193,14 +199,14 @@ Tippe auf eine Frage, um die Antwort zu sehen.
 <details>
 <summary><b>„Der Link passt nicht“</b></summary>
 
-Trag die Adresse deines Portals mit **https://** am Anfang ein. Sie muss auf **prohka-cloud.de** enden. Andere Portale kennt die App noch nicht.
+Trag die Adresse deines Portals mit **https://** am Anfang ein. Sie muss auf **prohka-cloud.de** enden oder **https://www.bfwka.de** sein. Andere Portale kennt die App noch nicht.
 
 </details>
 
 <details>
 <summary><b>„Das Portal hat die Anmeldung abgelehnt“</b></summary>
 
-Prüfe E-Mail-Adresse und Code, am besten mit einer Anmeldung im Browser. Trag beides neu ein, tippe auf **Speichern** und dann auf **Jetzt abrufen**. Bis dahin versucht es die App nicht von selbst.
+Prüfe E-Mail-Adresse und Code oder Passwort, am besten mit einer Anmeldung im Browser. Trag beides neu ein, tippe auf **Speichern** und dann auf **Jetzt abrufen**. Bis dahin versucht es die App nicht von selbst.
 
 </details>
 
@@ -222,6 +228,13 @@ Meist liegt es am Portal oder an deiner Internetverbindung. Beim monatlichen Abr
 <summary><b>„Auf der Seite wurden keine Verbrauchswerte gefunden“ oder „anders geantwortet als erwartet“</b></summary>
 
 Prüfe im Browser, ob deine Werte dort stehen. Wenn ja, hat sich das Portal vielleicht geändert. Schick dann die Diagnose ins Forum ([Kapitel 12](#12-diagnose-und-hilfe)).
+
+</details>
+
+<details>
+<summary><b>„Die App konnte die neueste PDF im Portal nicht sicher lesen“</b></summary>
+
+Das betrifft nur BFW. Die App sucht in der PDF nach den Monaten und nach „Heizung“ und „Warmwasser“, kleine Änderungen stören sie nicht. Passen die Zahlen nicht zusammen oder ist die PDF ganz anders aufgebaut, übernimmt sie nichts, damit keine falschen Werte erscheinen. Deine bisherigen Werte bleiben. Schick dann die Diagnose ins Forum ([Kapitel 12](#12-diagnose-und-hilfe)).
 
 </details>
 
@@ -249,7 +262,7 @@ Die App lässt den laufenden Monat und unplausible Monate weg, das Portal rechne
 <details>
 <summary><b>Alle Werte sind weg, nachdem ich den Link geändert habe</b></summary>
 
-Bei einem anderen Portal oder einer anderen Wohnung beginnt die App neu, damit sich nichts vermischt. **Jetzt abrufen** holt die Werte der neuen Wohnung.
+Bei einem anderen Portal oder einer anderen Wohnung, bei BFW auch bei einer anderen E-Mail-Adresse, beginnt die App neu, damit sich nichts vermischt. **Jetzt abrufen** holt die Werte der neuen Wohnung.
 
 </details>
 
@@ -272,12 +285,13 @@ Frag im [Homey-Forum](https://community.homey.app/t/164322). Klappt der Abruf ni
 2. Ganz unten **Diagnose anzeigen** tippen.
 3. Den Text kopieren und im Forum einfügen. Schreib dazu, was passiert ist.
 
-Die Diagnose zeigt nur, wie das Portal aufgebaut war. Verbrauchswerte, Name, Adresse und Zugangsdaten stehen nicht darin.
+Die Diagnose zeigt nur, wie das Portal und die PDF aufgebaut waren. Verbrauchswerte, Name, Adresse und Zugangsdaten stehen nicht darin.
 
 [↑ Zum Inhalt](#inhalt)
 
 ## 13. Neu in den letzten Versionen
 
+- **0.4.0:** Neu ist das uVI-Portal von BFW (www.bfwka.de). Die App liest Heizung und Warmwasser aus der monatlichen PDF. In den Einstellungen gibt es einen Knopf zur Anleitung.
 - **0.3.1:** Link zum Forum auf der Seite der App. Auf Englisch heißt sie „Home Consumption“.
 - **0.3.0:** Erste Version unter dem Namen „Zählerportal“. Sie ersetzt „PROHKA Verbrauch“.
 
