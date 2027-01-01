@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Türschloss mit Tastenfeld und Fingerabdruckleser an einer grünen Tür" width="500">
 
-**Version 0.1.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.ttlock/test/)
+**Version 0.1.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.ttlock/test/) · [Fragen im Forum](https://community.homey.app/t/164354)
 
 Mit **TTLock** schließt du Türschlösser mit TTLock-Technik über Homey auf und zu. Du siehst, ob abgeschlossen ist und wie voll die Batterien sind. Und du startest Flows, wenn jemand aufschließt, mit Namen und ob es Fingerabdruck, Code oder Karte war. Viele Marken nutzen diese Technik. Steuerst du dein Schloss mit der App „TTLock“, passt es.
 
@@ -272,7 +272,7 @@ Nichts Passendes dabei? So bekommst du Hilfe: [Kapitel 12](#12-protokoll-und-hil
 
 ## 12. Protokoll und Hilfe
 
-Frag im [Homey-Forum](https://community.homey.app/). Hilfreich ist das Protokoll der App:
+Frag im [Homey-Forum](https://community.homey.app/t/164354), gern auch auf Deutsch. Hilfreich ist das Protokoll der App:
 
 1. In den App-Einstellungen **Jetzt lesen** tippen oder den Befehl wiederholen, der nicht klappt.
 2. Ganz unten **Protokoll anzeigen** tippen.

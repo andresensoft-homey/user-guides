@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Door lock with keypad and fingerprint reader on a green door" width="500">
 
-**Version 0.1.0** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.ttlock/test/)
+**Version 0.1.0** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.ttlock/test/) · [Questions in the forum](https://community.homey.app/t/164354)
 
 With **TTLock** you lock and unlock door locks with TTLock electronics from Homey. You see whether the door is locked and how full the batteries are. And you start Flows when someone unlocks the door, with the name and whether it was a fingerprint, passcode or card. Many brands use these electronics. If you control your lock with the app “TTLock”, it is the right one.
 
@@ -272,7 +272,7 @@ Nothing that fits? This is how you get help: [chapter 12](#12-log-and-help).
 
 ## 12. Log and help
 
-Ask in the [Homey forum](https://community.homey.app/). The log of the app helps:
+Ask in the [Homey forum](https://community.homey.app/t/164354), in English or German. The log of the app helps:
 
 1. In the app settings, tap **Read now** or repeat the command that fails.
 2. Tap **Show log** at the very bottom.
