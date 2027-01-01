@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Hand on the thermostat of a radiator, a glass of water on the windowsill" width="500">
 
-**Version 0.4.0** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
+**Version 0.4.1** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
 
 **Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals** and with the **uVI portal of BFW**.
 
@@ -291,6 +291,7 @@ The diagnosis only shows how the portal and the PDF were built. It does not cont
 
 ## 13. New in the latest versions
 
+- **0.4.1:** Fixed: With BFW the app could not choose a month in the portal and showed no values.
 - **0.4.0:** New is the uVI portal of BFW (www.bfwka.de). The app reads heating and hot water from the monthly PDF. The settings have a button that opens the guide.
 - **0.3.1:** Link to the forum on the page of the app. In English it is called "Home Consumption".
 - **0.3.0:** First version under the name "Zählerportal". It replaces "PROHKA Verbrauch".
