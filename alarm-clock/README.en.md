@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Blue alarm clock with two bells on a bedside table, behind it a bed in the morning sun" width="500">
 
-**Version 0.1.1** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.alarmclock/test/)
+**Version 0.1.2** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.alarmclock/test/)
 
 With **Alarm Clock** you change Homey's own alarms right on your dashboard: switch them on and off, change the time and the weekdays, or skip an alarm just once. In Flows you set alarms to a time, start something shortly before an alarm rings and use the alarm time as a tag.
 
@@ -190,6 +190,7 @@ No, that only works in the Homey app.
 
 ## 10. New in the latest versions
 
+- **0.1.2:** The App Store page links to the guide and the [forum topic](https://community.homey.app/t/164365).
 - **0.1.1:** New app image. The question mark in the settings opens this guide.
 - **0.1.0:** First test version.
 

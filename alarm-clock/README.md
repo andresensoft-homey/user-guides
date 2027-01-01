@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Blauer Wecker mit zwei Glocken auf einem Nachttisch, dahinter ein Bett in der Morgensonne" width="500">
 
-**Version 0.1.1** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.alarmclock/test/)
+**Version 0.1.2** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.alarmclock/test/)
 
 Mit **Wecker** änderst du Homeys eigene Wecker direkt im Dashboard: ein- und ausschalten, Uhrzeit und Wochentage ändern oder einen Wecker nur einmal auslassen. In Flows stellst du Wecker auf eine Uhrzeit, startest etwas kurz vor dem Klingeln und nutzt die Weckzeit als Tag.
 
@@ -190,6 +190,7 @@ Nein, das geht nur in der Homey-App.
 
 ## 10. Neu in den letzten Versionen
 
+- **0.1.2:** Die Seite im App Store führt zur Anleitung und zum [Forum-Thema](https://community.homey.app/t/164366).
 - **0.1.1:** Neues App-Bild. Das Fragezeichen in den Einstellungen öffnet diese Anleitung.
 - **0.1.0:** Erste Testversion.
 
