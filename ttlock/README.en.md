@@ -6,9 +6,9 @@
 
 🌐 [Deutsch](README.md) · **English**
 
-<img src="bilder/large.png" alt="Door lock with keypad and fingerprint reader on a green door, below it a yellow bar saying “Development paused”" width="500">
+<img src="bilder/large.png" alt="Door lock with keypad and fingerprint reader on a door, in grey, below it a yellow bar saying “Pausiert · Paused”" width="500">
 
-**Version 0.1.1** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.ttlock/test/) · [Questions in the forum](https://community.homey.app/t/164354)
+**Version 0.1.2** (test version) · January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.ttlock/test/) · [Questions in the forum](https://community.homey.app/t/164354)
 
 With **TTLock** you lock and unlock door locks with TTLock electronics from Homey. You see whether the door is locked and how full the batteries are. And you start Flows when someone unlocks the door, with the name and whether it was a fingerprint, passcode or card. Many brands use these electronics. If you control your lock with the app “TTLock”, it is the right one.
 
@@ -59,7 +59,7 @@ The app is still a test version and cannot be found in the App Store.
 
 You recognise the app by this icon:
 
-<img src="bilder/icon-app.png" alt="TTLock app icon: white padlock on teal" width="72">
+<img src="bilder/icon-app.png" alt="TTLock app icon: white padlock with a pause sign on grey, below it the word PAUSED" width="72">
 
 The app is available in English and German.
 
@@ -288,6 +288,7 @@ The log only contains the time, the kind of request and the result. It does not 
 
 ## 13. New in recent versions
 
+- **0.1.2:** The picture and the icon of the app are grey and show the pause.
 - **0.1.1:** Note about the paused development in the app picture and in the app settings, which also have a button for this guide.
 - **0.1.0:** First test version.
 
