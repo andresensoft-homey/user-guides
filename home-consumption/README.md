@@ -8,11 +8,11 @@
 
 <img src="bilder/large.png" alt="Hand am Thermostat eines Heizkörpers, auf der Fensterbank steht Wasser" width="500">
 
-**Version 0.5.1** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
+**Version 0.6.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
 
-**Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Bisher geht das mit **PROHKA-Portalen**, mit dem **uVI-Portal von BFW** und mit dem **Mieterportal von Techem**.
+**Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Das geht mit **PROHKA-Portalen**, mit dem **uVI-Portal von BFW** und mit dem **Mieterportal von Techem**. Sieben weitere Portale kannst du ausprobieren, siehe [Kapitel 1](#1-voraussetzungen).
 
-> ℹ️ **Hinweis:** Die App ist inoffiziell und stammt weder von PROHKA, BFW oder Techem noch von einem anderen Messdienst. Sie zeigt nur an, was im Portal steht. Für die Abrechnung gelten allein die Zahlen deines Messdienstes.
+> ℹ️ **Hinweis:** Die App ist inoffiziell und stammt von keinem der genannten Messdienste und Portale. Sie zeigt nur an, was im Portal steht. Für die Abrechnung gelten allein die Zahlen deines Messdienstes.
 
 ## Inhalt
 
@@ -37,20 +37,32 @@ Bilder kannst du antippen, um sie größer zu sehen.
 ## 1. Voraussetzungen
 
 - **Homey Pro** mit Homey 12.4.5 oder neuer
-- Ein Zugang zum **Portal deines Messdienstes**, siehe Liste unten. Seine Adresse steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
+- Ein Zugang zum **Portal deines Messdienstes**, siehe Listen unten. Seine Adresse steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
 - Die **E-Mail-Adresse** und der **Code** oder das **Passwort**, mit denen du dich dort im Browser anmeldest
 
-**Diese Portale gehen bisher:**
+**Diese Portale gehen:**
 
 - **PROHKA:** Die Adresse endet auf **prohka-cloud.de**.
 - **BFW** (uVI-Portal): **www.bfwka.de**, ohne Kaltwasser
 - **Techem** (Mieterportal): **mieter.techem.de**
 
+**Zum Ausprobieren:** Diese Portale sind eingebaut, aber noch niemand hat sie mit einem echten Zugang bestätigt.
+
+- **ista EcoTrend:** **ecotrend.ista.de**, ohne Zwei-Faktor-Anmeldung
+- **KALO:** **meine.kalo.de**
+- **Minol:** **webservices.minol.com**
+- **BRUNATA München** (BRUdirekt): **nutzerportal.brunata-muenchen.de**. Kaltwasser ist dort das gesamte Wasser, das Warmwasser zählt mit.
+- **Aareon**, Portal vieler Vermieter: Die Adresse endet auf **aareon.com**, bei der LEG ist es **portal.leg-wohnen.de**. Hat dein Vermieter eine andere Adresse, schreib sie ins Forum.
+- **araApp:** **ara-app.de**
+- **Portal24** von Immoware24: **www.portal24.com**
+
+Du hast eins davon? Dann probier es aus und schreib ins [Forum](https://community.homey.app/t/164322), ob es klappt. Klappt es nicht, hilft die Diagnose ([Kapitel 12](#12-diagnose-und-hilfe)).
+
 > 💡 Melde dich zuerst einmal im Browser am Portal an. Klappt es dort und siehst du deine Werte, hat auch die App alles, was sie braucht.
 
 > ⚠️ Die App meldet sich einmal im Monat automatisch mit deinem Zugang an. Prüfe bitte selbst in den Nutzungsbedingungen deines Portals, ob das erlaubt ist.
 
-Dein Messdienst hat ein anderes Portal? Weitere Anbieter können dazukommen, wenn jemand mit passenden Daten hilft. Schreib dazu gern ins [Forum](https://community.homey.app/t/164322).
+Dein Messdienst hat ein ganz anderes Portal? Weitere Anbieter können dazukommen, wenn jemand mit passenden Daten hilft. Schreib dazu gern ins [Forum](https://community.homey.app/t/164322).
 
 [↑ Zum Inhalt](#inhalt)
 
@@ -80,7 +92,7 @@ Die App gibt es auf Deutsch und Englisch. Auf Englisch heißt sie „Home Consum
 
 <img src="bilder/settings-access.png" alt="Zugang zum Portal: Link, E-Mail-Adresse, Code oder Passwort und Tag des Abrufs" width="320">
 
-- **Link zum Portal:** Es reicht die Startseite, so wie sie in der Nachricht des Messdienstes steht. Die App sucht deine Wohnung nach der Anmeldung selbst. Bei BFW ist es **https://www.bfwka.de**, bei Techem **https://mieter.techem.de**.
+- **Link zum Portal:** Es reicht die Startseite, so wie sie in der Nachricht des Messdienstes steht. Die App sucht deine Wohnung nach der Anmeldung selbst. Die Adressen stehen in [Kapitel 1](#1-voraussetzungen), davor gehört **https://**.
 - **Code oder Passwort:** Es wird nach dem Speichern nicht mehr angezeigt. Willst du nur etwas anderes ändern, lass das Feld leer, dann bleibt der alte Eintrag.
 - **Abruf am Tag des Monats:** siehe [Kapitel 8](#8-wann-die-app-abruft).
 
@@ -136,7 +148,7 @@ Unter **Mehr → Apps → Zählerportal → Einstellungen** siehst du für jede 
 - **Links** steht der letzte vollständige Monat, **rechts** die Summe des Jahres bis dahin. Darunter siehst du den Unterschied zum gleichen Zeitraum im Vorjahr. Grün heißt weniger, Gelb mehr.
 - **Diagramm:** Blau ist das laufende Jahr, Grau das Vorjahr. Ein heller Balken ist der laufende Monat, der noch nicht mitzählt.
 - **Einen Monat antippen** zeigt beide Werte unter dem Diagramm.
-- **Stand im Portal** ist das Datum der letzten Ablesung, bei BFW und Techem das Ende des letzten Monats, für den es Werte gibt.
+- **Stand im Portal** ist das Datum der letzten Ablesung, bei allen Portalen außer PROHKA das Ende des letzten Monats, für den es Werte gibt.
 - **Alle Monate** klappt eine Tabelle mit beiden Jahren auf.
 
 <img src="bilder/settings-months.png" alt="Tabelle Alle Monate mit zwei Jahren" width="320">
@@ -165,12 +177,12 @@ Die App ruft **einmal im Monat** von selbst ab, am eingestellten Tag ab 6 Uhr. W
 > 💡 Wähle einen Tag, an dem die neuen Werte schon im Portal stehen, also ein paar Tage nach der Nachricht deines Messdienstes.
 
 - **Klappt ein Abruf nicht,** versucht es die App am nächsten Tag wieder, höchstens dreimal im Monat.
-- **Fehlt bei BFW oder Techem der letzte Monat noch,** sieht die App alle drei Tage wieder nach, höchstens dreimal im Monat.
+- **Fehlt der letzte Monat noch,** sieht die App alle drei Tage wieder nach, höchstens dreimal im Monat. Nur bei PROHKA geht das nicht.
 - **Lehnt das Portal die Anmeldung ab,** versucht sie es erst wieder, wenn du die Zugangsdaten geändert hast. So wird dein Zugang nicht wegen falscher Versuche gesperrt.
 - Klappt der Abruf auch dann nicht oder ist die Anmeldung abgelehnt, bekommst du eine Mitteilung in der **Zeitleiste** von Homey.
 - **Von Hand:** **Jetzt abrufen** in den App-Einstellungen. Mehr als einmal im Monat bringt meist nichts Neues.
 
-**Frühere Monate:** PROHKA-Portale zeigen nur das laufende und das vorige Jahr, bei Techem holt die App dieselbe Zeit. Bei BFW liest die App die letzten zwölf PDFs, in jeder steht auch der gleiche Monat des Vorjahrs. Was die App einmal geholt hat, bleibt gespeichert, auch wenn es im Portal verschwindet. Korrigiert das Portal einen Wert, übernimmt ihn die App beim nächsten Abruf.
+**Frühere Monate:** PROHKA-Portale zeigen nur das laufende und das vorige Jahr, dieselbe Zeit holt die App auch bei den anderen Portalen. Nur bei BFW liest sie die letzten zwölf PDFs, in jeder steht auch der gleiche Monat des Vorjahrs. Was die App einmal geholt hat, bleibt gespeichert, auch wenn es im Portal verschwindet. Korrigiert das Portal einen Wert, übernimmt ihn die App beim nächsten Abruf.
 
 [↑ Zum Inhalt](#inhalt)
 
@@ -191,7 +203,7 @@ Sobald das Portal den Wert korrigiert, zählt er nach dem nächsten Abruf mit. B
 ## 10. Datenschutz
 
 - **Link, E-Mail-Adresse, Code und Verbrauchswerte** speichert die App nur auf deinem Homey.
-- **Anmelden** kann sie sich nur am Portal, das du eingetragen hast. Leitet es auf eine fremde Adresse um, bricht sie ab. Bei Techem läuft die Anmeldung wie im Browser über den Anmeldedienst, den Techem bei Microsoft nutzt (techemtenantportal.b2clogin.com).
+- **Anmelden** kann sie sich nur am Portal, das du eingetragen hast. Leitet es auf eine fremde Adresse um, bricht sie ab. Bei Techem, Minol, ista und araApp läuft die Anmeldung wie im Browser über den Anmeldedienst, den das Portal selbst nutzt. Die App kennt dessen Adresse und sendet dein Passwort nur dorthin.
 - **Zugangsdaten löschen** entfernt Link, E-Mail-Adresse und Code. Die Werte bleiben sichtbar, abgerufen wird nichts mehr.
 - **PDFs von BFW** liest die App direkt auf deinem Homey. Sie merkt sich nur die Verbrauchswerte, nicht die Datei, deinen Namen oder deine Adresse.
 - **Alles löschen:** die App deinstallieren.
@@ -203,9 +215,9 @@ Sobald das Portal den Wert korrigiert, zählt er nach dem nächsten Abruf mit. B
 Tippe auf eine Frage, um die Antwort zu sehen.
 
 <details>
-<summary><b>„Der Link passt nicht“</b></summary>
+<summary><b>„Der Link passt zu keinem Portal“</b></summary>
 
-Trag die Adresse deines Portals mit **https://** am Anfang ein. Sie muss auf **prohka-cloud.de** enden oder **https://www.bfwka.de** oder **https://mieter.techem.de** sein. Andere Portale kennt die App noch nicht.
+Trag die Adresse deines Portals mit **https://** am Anfang ein, so wie sie in [Kapitel 1](#1-voraussetzungen) steht. Andere Portale kennt die App noch nicht.
 
 </details>
 
@@ -219,14 +231,21 @@ Prüfe E-Mail-Adresse und Code oder Passwort, am besten mit einer Anmeldung im B
 <details>
 <summary><b>„Das Portal verlangt nach der Anmeldung noch einen Schritt“</b></summary>
 
-Vielleicht will das Portal, dass du neuen Bedingungen zustimmst. Das macht die App nicht für dich. Melde dich einmal im Browser an, erledige den Schritt dort und tippe danach auf **Jetzt abrufen**.
+Vielleicht will das Portal, dass du neuen Bedingungen zustimmst, oder es fragt nach einem zweiten Code. Das macht die App nicht für dich. Melde dich einmal im Browser an, erledige den Schritt dort und tippe danach auf **Jetzt abrufen**. Mit einer dauerhaften Zwei-Faktor-Anmeldung kann die App nicht abrufen.
 
 </details>
 
 <details>
 <summary><b>„Deine Wohnung war nicht eindeutig zu finden“</b></summary>
 
-Die Anmeldung hat geklappt, aber die App hat keine oder mehrere Wohnungen gefunden. Öffne deine Wohnung im Browser und kopiere die Adresse aus der Adresszeile. Sie enthält **/flat/**. Trag sie als **Link zum Portal** ein.
+Das betrifft nur PROHKA. Die Anmeldung hat geklappt, aber die App hat keine oder mehrere Wohnungen gefunden. Öffne deine Wohnung im Browser und kopiere die Adresse aus der Adresszeile. Sie enthält **/flat/**. Trag sie als **Link zum Portal** ein.
+
+</details>
+
+<details>
+<summary><b>„Zu deinem Zugang gehören mehrere Wohnungen“</b></summary>
+
+Die App kann bisher nur eine Wohnung zeigen und rät nicht, welche du meinst. Schreib bitte ins [Forum](https://community.homey.app/t/164322), welches Portal du hast.
 
 </details>
 
@@ -238,9 +257,9 @@ Meist liegt es am Portal oder an deiner Internetverbindung. Beim monatlichen Abr
 </details>
 
 <details>
-<summary><b>„Auf der Seite wurden keine Verbrauchswerte gefunden“ oder „anders geantwortet als erwartet“</b></summary>
+<summary><b>„Keine Verbrauchswerte gefunden“ oder „anders geantwortet als erwartet“</b></summary>
 
-Prüfe im Browser, ob deine Werte dort stehen. Wenn ja, hat sich das Portal vielleicht geändert. Schick dann die Diagnose ins Forum ([Kapitel 12](#12-diagnose-und-hilfe)).
+Prüfe im Browser, ob deine Werte dort stehen. Heizung kann die App nur zeigen, wenn das Portal sie in kWh nennt. Reine „Einheiten“ der Heizkostenverteiler gehen nicht. Stehen dort Werte in kWh oder m³, hat sich das Portal vielleicht geändert. Schick dann die Diagnose ins Forum ([Kapitel 12](#12-diagnose-und-hilfe)).
 
 </details>
 
@@ -273,16 +292,16 @@ Die App lässt den laufenden Monat und unplausible Monate weg, das Portal rechne
 </details>
 
 <details>
-<summary><b>Bei Techem fehlen einzelne Monate</b></summary>
+<summary><b>Bei Techem oder Minol fehlen einzelne Monate</b></summary>
 
-Techem hält manche Werte selbst für unplausibel und blendet sie im Portal aus. Die App lässt diese Monate weg. Korrigiert Techem sie, kommen sie mit einem späteren Abruf.
+Techem hält manche Werte selbst für unplausibel und blendet sie im Portal aus. Minol kennzeichnet Monate, für die nicht alle Zähler Werte gesendet haben. Die App lässt beide weg, damit nichts Falsches im Vergleich steht. Korrigiert das Portal sie, kommen sie mit einem späteren Abruf.
 
 </details>
 
 <details>
 <summary><b>Alle Werte sind weg, nachdem ich den Link geändert habe</b></summary>
 
-Bei einem anderen Portal oder einer anderen Wohnung, bei BFW und Techem auch bei einer anderen E-Mail-Adresse, beginnt die App neu, damit sich nichts vermischt. **Jetzt abrufen** holt die Werte der neuen Wohnung.
+Bei einem anderen Portal oder einer anderen Wohnung, außer bei PROHKA auch bei einer anderen E-Mail-Adresse, beginnt die App neu, damit sich nichts vermischt. **Jetzt abrufen** holt die Werte der neuen Wohnung.
 
 </details>
 
@@ -311,6 +330,7 @@ Die Diagnose zeigt nur, wie das Portal und die PDF aufgebaut waren. Verbrauchswe
 
 ## 13. Neu in den letzten Versionen
 
+- **0.6.0:** Sieben weitere Portale zum Ausprobieren: ista EcoTrend, KALO, Minol, BRUNATA München, Aareon, araApp und Portal24. Mit einem echten Zugang hat sie noch niemand bestätigt.
 - **0.5.1:** Die Einstellungen zeigen die unterstützten Portale als Liste. Techem ist von einem Nutzer bestätigt.
 - **0.5.0:** Neu ist das Mieterportal von Techem (mieter.techem.de). Die App sagt, wenn das Portal nach der Anmeldung noch einen Schritt verlangt.
 - **0.4.2:** Behoben: Bei BFW konnte die App die monatliche PDF noch nicht öffnen.
