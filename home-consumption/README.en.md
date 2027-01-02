@@ -10,9 +10,9 @@
 
 **Version 0.5.0** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
 
-**Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals** and with the **uVI portal of BFW**.
+**Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals**, with the **uVI portal of BFW** and with the **tenant portal of Techem**.
 
-> ℹ️ **Please note:** The app is unofficial and is made neither by PROHKA nor by BFW or any other metering service. It only shows what the portal says. Only the figures of your metering service count for the bill.
+> ℹ️ **Please note:** The app is unofficial and is made neither by PROHKA, BFW or Techem nor by any other metering service. It only shows what the portal says. Only the figures of your metering service count for the bill.
 
 ## Contents
 
@@ -37,14 +37,12 @@ You can tap the pictures to see them larger.
 ## 1. Requirements
 
 - **Homey Pro** with Homey 12.4.5 or newer
-- Access to the **portal of your metering service**. Its address ends in **prohka-cloud.de** or is **www.bfwka.de**. You find it in the message the metering service sends you about new consumption values.
+- Access to the **portal of your metering service**. Its address ends in **prohka-cloud.de** or is **www.bfwka.de** or **mieter.techem.de**. You find it in the message the metering service sends you about new consumption values.
 - The **email address** and the **code** or **password** you use to sign in there in your browser
 
 > 💡 First sign in to the portal once in your browser. If that works and you see your values, the app has everything it needs as well.
 
 > ⚠️ The app signs in automatically with your access once a month. Please check the terms of use of your portal yourself to see whether this is allowed.
-
-> 🧪 **To try out since 0.5.0:** the tenant portal of **Techem**. The link to the portal is **https://mieter.techem.de**, with the email address and password you use there. Nobody has confirmed it with a real account yet. Please write in the forum whether it works, ideally with the diagnosis ([chapter 12](#12-diagnosis-and-help)).
 
 Does your metering service use a different portal? More providers can be added if someone helps with suitable data. Feel free to write about it in the [forum](https://community.homey.app/t/164322).
 
@@ -76,7 +74,7 @@ The app is available in German and English. In German it is called "Zählerporta
 
 <img src="bilder/en/settings-access.png" alt="Access to the portal: link, email address, code or password and day of the fetch" width="320">
 
-- **Link to the portal:** The home page is enough, just as it is given in the message from your metering service. The app finds your flat by itself after signing in. For BFW it is **https://www.bfwka.de**.
+- **Link to the portal:** The home page is enough, just as it is given in the message from your metering service. The app finds your flat by itself after signing in. For BFW it is **https://www.bfwka.de**, for Techem **https://mieter.techem.de**.
 - **Code or password:** It is no longer shown once saved. If you only want to change something else, leave the field empty and the old entry stays.
 - **Fetch on day of the month:** see [chapter 8](#8-when-the-app-fetches-the-values).
 
@@ -132,7 +130,7 @@ Under **More → Apps → Home Consumption → Settings** you see a chart with t
 - The last complete month is on the **left**, the total of the year up to then on the **right**. Below you see the difference from the same period last year. Green means less, yellow means more.
 - **Chart:** Blue is the current year, grey is last year. A light bar is the current month, which does not count yet.
 - **Tapping a month** shows both values below the chart.
-- **Reading in the portal** is the date of the last meter reading, with BFW the end of the last month that has a PDF.
+- **Reading in the portal** is the date of the last meter reading, with BFW and Techem the end of the last month that has values.
 - **All months** opens a table with both years.
 
 <img src="bilder/en/settings-months.png" alt="All months table with two years" width="320">
@@ -161,12 +159,12 @@ The app fetches the values by itself **once a month**, on the day you set, from 
 > 💡 Choose a day on which the new values are already in the portal, so a few days after the message from your metering service.
 
 - **If a fetch fails,** the app tries again the next day, at most three times a month.
-- **If the PDF for the last month is not there yet with BFW,** the app looks again every three days, at most three times a month.
+- **If the last month is not there yet with BFW or Techem,** the app looks again every three days, at most three times a month.
 - **If the portal rejects the sign-in,** the app only tries again once you have changed the credentials. This keeps your access from being blocked because of failed attempts.
 - If the fetch still fails after that or the sign-in was rejected, you get a notification in Homey's **timeline**.
 - **Manually:** **Fetch now** in the app settings. More than once a month usually brings nothing new.
 
-**Earlier months:** PROHKA portals only show the current and the previous year. With BFW, the app reads the last twelve PDFs, each of which also names the same month of last year. What the app has fetched once stays stored, even if it disappears from the portal. If the portal corrects a value, the app takes it over with the next fetch.
+**Earlier months:** PROHKA portals only show the current and the previous year, with Techem the app fetches the same period. With BFW, the app reads the last twelve PDFs, each of which also names the same month of last year. What the app has fetched once stays stored, even if it disappears from the portal. If the portal corrects a value, the app takes it over with the next fetch.
 
 [↑ Contents](#contents)
 
@@ -201,7 +199,7 @@ Tap a question to see the answer.
 <details>
 <summary><b>"This link does not fit"</b></summary>
 
-Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de** or be **https://www.bfwka.de**. To try out, **https://mieter.techem.de** works as well. The app does not know any other portals yet.
+Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de** or be **https://www.bfwka.de** or **https://mieter.techem.de**. The app does not know any other portals yet.
 
 </details>
 
@@ -269,6 +267,13 @@ The app leaves out the current month and implausible months, while the portal in
 </details>
 
 <details>
+<summary><b>With Techem, some months are missing</b></summary>
+
+Techem itself considers some values implausible and hides them in the portal. The app leaves these months out. If Techem corrects them, they arrive with a later fetch.
+
+</details>
+
+<details>
 <summary><b>All values are gone after I changed the link</b></summary>
 
 With a different portal or a different flat, with BFW and Techem also with a different email address, the app starts over so that nothing gets mixed up. **Fetch now** gets the values of the new flat.
@@ -300,7 +305,7 @@ The diagnosis only shows how the portal and the PDF were built. It does not cont
 
 ## 13. New in the latest versions
 
-- **0.5.0:** New to try out is the tenant portal of Techem (mieter.techem.de). The app tells you if the portal asks for another step after the sign-in.
+- **0.5.0:** New is the tenant portal of Techem (mieter.techem.de). The app tells you if the portal asks for another step after the sign-in.
 - **0.4.2:** Fixed: With BFW the app still could not open the monthly PDF.
 - **0.4.1:** Fixed: With BFW the app could not choose a month in the portal and showed no values.
 - **0.4.0:** New is the uVI portal of BFW (www.bfwka.de). The app reads heating and hot water from the monthly PDF. The settings have a button that opens the guide.
