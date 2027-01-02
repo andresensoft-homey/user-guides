@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Hand on the thermostat of a radiator, a glass of water on the windowsill" width="500">
 
-**Version 0.4.2** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
+**Version 0.5.0** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
 
 **Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals** and with the **uVI portal of BFW**.
 
@@ -43,6 +43,8 @@ You can tap the pictures to see them larger.
 > 💡 First sign in to the portal once in your browser. If that works and you see your values, the app has everything it needs as well.
 
 > ⚠️ The app signs in automatically with your access once a month. Please check the terms of use of your portal yourself to see whether this is allowed.
+
+> 🧪 **To try out since 0.5.0:** the tenant portal of **Techem**. The link to the portal is **https://mieter.techem.de**, with the email address and password you use there. Nobody has confirmed it with a real account yet. Please write in the forum whether it works, ideally with the diagnosis ([chapter 12](#12-diagnosis-and-help)).
 
 Does your metering service use a different portal? More providers can be added if someone helps with suitable data. Feel free to write about it in the [forum](https://community.homey.app/t/164322).
 
@@ -185,7 +187,7 @@ As soon as the portal corrects the value, it counts after the next fetch. If it 
 ## 10. Privacy
 
 - The app stores **the link, email address, code and consumption values** only on your Homey.
-- It can **only sign in** to the portal you entered. If the portal redirects to a different address, the app stops.
+- It can **only sign in** to the portal you entered. If the portal redirects to a different address, the app stops. With Techem, signing in goes through the sign-in service Techem uses at Microsoft (techemtenantportal.b2clogin.com), as it does in a browser.
 - **Delete credentials** removes the link, email address and code. The values stay visible, nothing is fetched any more.
 - **PDFs from BFW** are read directly on your Homey. The app only keeps the consumption values, not the file, your name or your address.
 - **To delete everything:** uninstall the app.
@@ -199,7 +201,7 @@ Tap a question to see the answer.
 <details>
 <summary><b>"This link does not fit"</b></summary>
 
-Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de** or be **https://www.bfwka.de**. The app does not know any other portals yet.
+Enter the address of your portal with **https://** at the start. It has to end in **prohka-cloud.de** or be **https://www.bfwka.de**. To try out, **https://mieter.techem.de** works as well. The app does not know any other portals yet.
 
 </details>
 
@@ -207,6 +209,13 @@ Enter the address of your portal with **https://** at the start. It has to end i
 <summary><b>"The portal rejected the sign-in"</b></summary>
 
 Check your email address and code or password, ideally by signing in with your browser. Enter both again, tap **Save** and then **Fetch now**. Until then the app does not try by itself.
+
+</details>
+
+<details>
+<summary><b>"The portal asks for another step after the sign-in"</b></summary>
+
+The portal may want you to accept new terms. The app does not do that for you. Sign in once in your browser, complete the step there and then tap **Fetch now**.
 
 </details>
 
@@ -262,7 +271,7 @@ The app leaves out the current month and implausible months, while the portal in
 <details>
 <summary><b>All values are gone after I changed the link</b></summary>
 
-With a different portal or a different flat, with BFW also with a different email address, the app starts over so that nothing gets mixed up. **Fetch now** gets the values of the new flat.
+With a different portal or a different flat, with BFW and Techem also with a different email address, the app starts over so that nothing gets mixed up. **Fetch now** gets the values of the new flat.
 
 </details>
 
@@ -291,6 +300,7 @@ The diagnosis only shows how the portal and the PDF were built. It does not cont
 
 ## 13. New in the latest versions
 
+- **0.5.0:** New to try out is the tenant portal of Techem (mieter.techem.de). The app tells you if the portal asks for another step after the sign-in.
 - **0.4.2:** Fixed: With BFW the app still could not open the monthly PDF.
 - **0.4.1:** Fixed: With BFW the app could not choose a month in the portal and showed no values.
 - **0.4.0:** New is the uVI portal of BFW (www.bfwka.de). The app reads heating and hot water from the monthly PDF. The settings have a button that opens the guide.
