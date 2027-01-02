@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Hand on the thermostat of a radiator, a glass of water on the windowsill" width="500">
 
-**Version 0.5.0** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
+**Version 0.5.1** (test version) · As of January 2027 · [Install the test version](https://homey.app/a/com.andresensoft.meterportal/test/) · [Questions in the forum](https://community.homey.app/t/164322)
 
 **Home Consumption** shows you in Homey how much **heating, hot water and cold water** your flat uses each month and compares it with last year. The app fetches the values once a month from the online portal of your metering service. So far this works with **PROHKA portals**, with the **uVI portal of BFW** and with the **tenant portal of Techem**.
 
@@ -311,6 +311,7 @@ The diagnosis only shows how the portal and the PDF were built. It does not cont
 
 ## 13. New in the latest versions
 
+- **0.5.1:** The settings show the supported portals as a list. Techem has been confirmed by a user.
 - **0.5.0:** New is the tenant portal of Techem (mieter.techem.de). The app tells you if the portal asks for another step after the sign-in.
 - **0.4.2:** Fixed: With BFW the app still could not open the monthly PDF.
 - **0.4.1:** Fixed: With BFW the app could not choose a month in the portal and showed no values.

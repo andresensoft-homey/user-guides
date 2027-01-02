@@ -8,7 +8,7 @@
 
 <img src="bilder/large.png" alt="Hand am Thermostat eines Heizkörpers, auf der Fensterbank steht Wasser" width="500">
 
-**Version 0.5.0** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
+**Version 0.5.1** (Testversion) · Stand Januar 2027 · [Testversion installieren](https://homey.app/a/com.andresensoft.meterportal/test/) · [Fragen im Forum](https://community.homey.app/t/164322)
 
 **Zählerportal** zeigt dir in Homey, was deine Wohnung im Monat an **Heizung, Warmwasser und Kaltwasser** verbraucht, und vergleicht es mit dem Vorjahr. Die App holt die Werte einmal im Monat aus dem Onlineportal deines Messdienstes. Bisher geht das mit **PROHKA-Portalen**, mit dem **uVI-Portal von BFW** und mit dem **Mieterportal von Techem**.
 
@@ -311,6 +311,7 @@ Die Diagnose zeigt nur, wie das Portal und die PDF aufgebaut waren. Verbrauchswe
 
 ## 13. Neu in den letzten Versionen
 
+- **0.5.1:** Die Einstellungen zeigen die unterstützten Portale als Liste. Techem ist von einem Nutzer bestätigt.
 - **0.5.0:** Neu ist das Mieterportal von Techem (mieter.techem.de). Die App sagt, wenn das Portal nach der Anmeldung noch einen Schritt verlangt.
 - **0.4.2:** Behoben: Bei BFW konnte die App die monatliche PDF noch nicht öffnen.
 - **0.4.1:** Behoben: Bei BFW konnte die App im Portal keinen Monat auswählen und zeigte keine Werte.
