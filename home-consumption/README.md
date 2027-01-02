@@ -37,8 +37,14 @@ Bilder kannst du antippen, um sie größer zu sehen.
 ## 1. Voraussetzungen
 
 - **Homey Pro** mit Homey 12.4.5 oder neuer
-- Ein Zugang zum **Portal deines Messdienstes**. Seine Adresse endet auf **prohka-cloud.de** oder lautet **www.bfwka.de** oder **mieter.techem.de**. Sie steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
+- Ein Zugang zum **Portal deines Messdienstes**, siehe Liste unten. Seine Adresse steht in der Nachricht, mit der dich der Messdienst über neue Verbrauchswerte informiert.
 - Die **E-Mail-Adresse** und der **Code** oder das **Passwort**, mit denen du dich dort im Browser anmeldest
+
+**Diese Portale gehen bisher:**
+
+- **PROHKA:** Die Adresse endet auf **prohka-cloud.de**.
+- **BFW** (uVI-Portal): **www.bfwka.de**, ohne Kaltwasser
+- **Techem** (Mieterportal): **mieter.techem.de**
 
 > 💡 Melde dich zuerst einmal im Browser am Portal an. Klappt es dort und siehst du deine Werte, hat auch die App alles, was sie braucht.
 

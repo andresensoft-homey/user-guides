@@ -37,8 +37,14 @@ You can tap the pictures to see them larger.
 ## 1. Requirements
 
 - **Homey Pro** with Homey 12.4.5 or newer
-- Access to the **portal of your metering service**. Its address ends in **prohka-cloud.de** or is **www.bfwka.de** or **mieter.techem.de**. You find it in the message the metering service sends you about new consumption values.
+- Access to the **portal of your metering service**, see the list below. You find its address in the message the metering service sends you about new consumption values.
 - The **email address** and the **code** or **password** you use to sign in there in your browser
+
+**These portals work so far:**
+
+- **PROHKA:** The address ends in **prohka-cloud.de**.
+- **BFW** (uVI portal): **www.bfwka.de**, without cold water
+- **Techem** (tenant portal): **mieter.techem.de**
 
 > 💡 First sign in to the portal once in your browser. If that works and you see your values, the app has everything it needs as well.
 
